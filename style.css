@@ -1,0 +1,127 @@
+* {
+  font-family: "Quicksand", sans-serif;
+  margin:0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+.main{
+    width:100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: linear-gradient(45deg, #874da2 0%, #c43a30 100%);
+}
+.box{
+    width:100%;
+    max-width: 540px;
+    padding: 40px 30px 70px;
+    margin: 100px auto 20px;
+    background-color:#fffffff0;
+    border-radius: 20px; 
+    color:black;   
+
+}
+.box h2{
+    text-align: center;
+    font-size:28px;
+    color: black;
+    margin-bottom: 30px;
+}
+.input-area{
+    width:100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin:10px 0px;
+    overflow: hidden; 
+    border-radius: 60px;
+    background-color:#edcaed;
+    margin-bottom: 40px;
+}
+.input-area input{
+    width:80%;
+    height: 50px;
+    padding: 0px 30px;
+    font-size: 16px;
+    border:none;
+    outline:none;
+    background-color: #edcaed;
+    border-radius: 60px;
+}
+.input-area button{
+    width: 80px;
+    height: 50px;
+    border-radius:60px;
+    color: black;
+    font-weight: 500;
+    background-image: linear-gradient(45deg, #874da2 0%, #c43a30 100%);
+    border:none;
+    outline:none;
+    cursor: pointer;
+}
+input::placeholder{
+    color: black;
+    font-weight: 400;
+}
+ul li{
+    list-style: none;
+    padding: 12px 8px 12px 50px;
+    font-size: 18px;
+    cursor: pointer;
+    user-select: none; /* text cannot be selected or copied by normal selection */
+    position:relative;
+    margin-left: 20px;
+    text-wrap: wrap;  /* goes to next line if the text is too long */
+    color: black;
+}
+ul li::before{
+    content:"";
+    height: 32px;
+    position:absolute;
+    width: 32px; 
+    background-image:url("radio.png");
+    background-size: cover;
+    background-position: center;
+    top: 10px;
+    left: 0px;
+}
+ul li.checked{
+    color:#2e3434a4;
+    text-decoration: line-through;
+}
+ul li.checked::before{
+    content:"";
+    height: 28px;
+    position:absolute;
+    width: 28px; 
+    background-image:url("check.png");
+    background-size: cover;
+    background-position: center;
+    top: 10px;
+    left: 0px;
+}
+
+ul li span{
+    position:absolute; 
+   right:0px;
+    top:8px;
+    font-size:24px;
+    color:black;
+
+}
+
+#saveTodo{
+    width: 12%;
+    height: 25px;
+    margin:28px;
+    border-radius:3px;
+    font-weight: 500;
+    color:rgb(145, 16, 108);
+    font-size: 12px;
+    border-width:1px;
+    border-style: dotted;
+    border-color: #988b8b;
+    cursor: pointer;
+    border-radius: 25px;
+}
